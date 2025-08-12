@@ -594,6 +594,89 @@ const appData = {
         }
     ],
 
+    dailyChallenges: [
+        {
+            id: 1,
+            title: "Minimalist tugma yaratish",
+            description: "Clean va zamonaviy ko'rinishda minimalist stil tugma yarating. Faqat 2 ta rang ishlatishingiz mumkin.",
+            difficulty: "beginner",
+            timeEstimate: "15 daqiqa",
+            icon: "fas fa-hand-pointer"
+        },
+        {
+            id: 2,
+            title: "Mobil ikonka to'plami",
+            description: "Mobil ilova uchun 6 ta bir xil stildagi monoton ikonka yarating. Tab bar uchun mos bo'lishi kerak.",
+            difficulty: "intermediate",
+            timeEstimate: "30 daqiqa",
+            icon: "fas fa-mobile-alt"
+        },
+        {
+            id: 3,
+            title: "Gradient card dizayni",
+            description: "Chiroyli gradient orqa fon bilan product card yarating. Shadow va hover effektlarini qo'shing.",
+            difficulty: "intermediate",
+            timeEstimate: "25 daqiqa",
+            icon: "fas fa-id-card"
+        },
+        {
+            id: 4,
+            title: "Logo redesign",
+            description: "Mavjud logoni qayta loyihalang. Zamonaviy va minimalist uslubda bajarilishi kerak.",
+            difficulty: "advanced",
+            timeEstimate: "45 daqiqa",
+            icon: "fas fa-certificate"
+        },
+        {
+            id: 5,
+            title: "Dashbord widget",
+            description: "Analytics ma'lumotlari uchun interaktiv widget yarating. Chart va statistika ko'rsating.",
+            difficulty: "advanced",
+            timeEstimate: "40 daqiqa",
+            icon: "fas fa-chart-bar"
+        },
+        {
+            id: 6,
+            title: "Landing page hero",
+            description: "Startup uchun hero section yarating. CTAs, headline va hero image bo'lishi kerak.",
+            difficulty: "intermediate",
+            timeEstimate: "35 daqiqa",
+            icon: "fas fa-rocket"
+        },
+        {
+            id: 7,
+            title: "E-commerce checkout",
+            description: "3 bosqichli checkout jarayoni uchun stepper va formalar yarating.",
+            difficulty: "advanced",
+            timeEstimate: "50 daqiqa",
+            icon: "fas fa-shopping-cart"
+        },
+        {
+            id: 8,
+            title: "Social media post",
+            description: "Instagram uchun carousel post template yarating. Brand guidelines asosida.",
+            difficulty: "beginner",
+            timeEstimate: "20 daqiqa",
+            icon: "fas fa-camera"
+        },
+        {
+            id: 9,
+            title: "Music player UI",
+            description: "Mobil music player interface yarating. Play controls va progress bar bilan.",
+            difficulty: "intermediate",
+            timeEstimate: "30 daqiqa",
+            icon: "fas fa-music"
+        },
+        {
+            id: 10,
+            title: "404 sahifa dizayni",
+            description: "Qiziqarli va user-friendly 404 error sahifa yarating. Animatsiya qo'shing.",
+            difficulty: "beginner",
+            timeEstimate: "25 daqiqa",
+            icon: "fas fa-exclamation-triangle"
+        }
+    ],
+
     shortcuts: [
         { function: "Tanlash vositasi", windows: "V", mac: "V" },
         { function: "To'g'ri burchakli shakl", windows: "R", mac: "R" },
@@ -1190,106 +1273,39 @@ const appData = {
             question: "Figmada workflow optimization qanday amalga oshiriladi?",
             options: [
                 "Faqat fast computer",
-                "Shortcuts, components, templates, automation",
+                "Shortcuts, components, automation va best practices",
                 "Faqat plugin'lar",
                 "Optimization kerak emas"
             ],
             correct: 1
         }
-    ],
-
-    dailyChallenges: [
-        {
-            title: "Minimalist login form",
-            description: "Minimalistik uslubda login formasi yarating. Faqat zarur elementlardan foydalaning.",
-            difficulty: "beginner",
-            timeEstimate: "30 daqiqa",
-            icon: "fas fa-user-lock"
-        },
-        {
-            title: "Gradient button set",
-            description: "5 xil gradient button yarating. Har biri turli holatlar uchun (primary, secondary, success, warning, danger).",
-            difficulty: "beginner",
-            timeEstimate: "45 daqiqa",
-            icon: "fas fa-palette"
-        },
-        {
-            title: "Mobile navigation",
-            description: "Mobil qurilma uchun hamburger menu va navigation yarating.",
-            difficulty: "intermediate",
-            timeEstimate: "1 soat",
-            icon: "fas fa-bars"
-        },
-        {
-            title: "Dashboard widget",
-            description: "Analytics dashboard uchun interaktiv statistic widget yarating.",
-            difficulty: "intermediate",
-            timeEstimate: "1.5 soat",
-            icon: "fas fa-chart-bar"
-        },
-        {
-            title: "E-commerce product card",
-            description: "Product gallery, pricing va add to cart funksiyasi bilan product card.",
-            difficulty: "intermediate",
-            timeEstimate: "2 soat",
-            icon: "fas fa-shopping-cart"
-        },
-        {
-            title: "Animated micro-interactions",
-            description: "Hover va click holatlar uchun micro-interaction animatsiyalari yarating.",
-            difficulty: "advanced",
-            timeEstimate: "2 soat",
-            icon: "fas fa-magic"
-        },
-        {
-            title: "Design system component",
-            description: "Katta loyiha uchun to'liq button component system yarating (variants, states, sizes).",
-            difficulty: "advanced",
-            timeEstimate: "3 soat",
-            icon: "fas fa-cogs"
-        },
-        {
-            title: "Weather app interface",
-            description: "Ob-havo ilovasi uchun to'liq interface yarating (current weather, forecast, settings).",
-            difficulty: "advanced",
-            timeEstimate: "4 soat",
-            icon: "fas fa-cloud-sun"
-        },
-        {
-            title: "Social media feed",
-            description: "Instagram yoki Twitter kabi ijtimoiy tarmoq feed interface yarating.",
-            difficulty: "intermediate",
-            timeEstimate: "2.5 soat",
-            icon: "fas fa-stream"
-        },
-        {
-            title: "Landing page hero",
-            description: "SaaS product uchun converting hero section yarating.",
-            difficulty: "intermediate",
-            timeEstimate: "2 soat",
-            icon: "fas fa-rocket"
-        }
     ]
 };
 
-// Application State
+// Global Variables
 let currentSection = 'home';
 let currentQuestionIndex = 0;
 let quizAnswers = [];
 let quizStarted = false;
 let currentPlatform = 'windows';
 
-// Initialize Application
+// Application Initialization
 document.addEventListener('DOMContentLoaded', function() {
+    console.log('Application loaded successfully');
+    initializeApp();
+});
+
+function initializeApp() {
     initializeNavigation();
-    initializeContent();
+    initializeLessons();
+    initializePractices();
     initializeShortcuts();
     initializeQuiz();
     initializeDailyChallenge();
     
     // Show home section by default
     showSection('home');
-});
+}
 
 // Navigation Functions
 function initializeNavigation() {
@@ -1299,10 +1315,12 @@ function initializeNavigation() {
     const heroButtons = document.querySelectorAll('.btn[data-section]');
 
     // Mobile menu toggle
-    navToggle.addEventListener('click', function() {
-        navToggle.classList.toggle('active');
-        navMenu.classList.toggle('active');
-    });
+    if (navToggle) {
+        navToggle.addEventListener('click', function() {
+            navToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+    }
 
     // Navigation links
     [...navLinks, ...heroButtons].forEach(link => {
@@ -1312,14 +1330,16 @@ function initializeNavigation() {
             showSection(section);
             
             // Close mobile menu
-            navToggle.classList.remove('active');
-            navMenu.classList.remove('active');
+            if (navToggle) {
+                navToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+            }
         });
     });
 
     // Close mobile menu when clicking outside
     document.addEventListener('click', function(e) {
-        if (!navToggle.contains(e.target) && !navMenu.contains(e.target)) {
+        if (navToggle && !navToggle.contains(e.target) && !navMenu.contains(e.target)) {
             navToggle.classList.remove('active');
             navMenu.classList.remove('active');
         }
@@ -1351,17 +1371,19 @@ function showSection(sectionName) {
         // Scroll to top
         window.scrollTo({ top: 0, behavior: 'smooth' });
         
+        // Track section visit
+        trackSectionVisit(sectionName);
+        
         // Trigger section-specific initialization
         if (sectionName === 'daily') {
-            initializeDailyChallenge();
+            generateDailyChallenge();
         }
     }
 }
 
-// Content Initialization
-function initializeContent() {
+// Lessons Functions
+function initializeLessons() {
     renderLessons();
-    renderPractices();
 }
 
 function renderLessons() {
@@ -1383,6 +1405,11 @@ function renderLessons() {
             </div>
         </div>
     `).join('');
+}
+
+// Practice Functions  
+function initializePractices() {
+    renderPractices();
 }
 
 function renderPractices() {
