@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figma o'rganish - Design13</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-palette"></i>
+                <span>Figma Academy</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#" class="nav-link" data-section="home">
+                    <i class="fas fa-home"></i>
+                    Bosh sahifa
+                </a>
+                <a href="#" class="nav-link" data-section="lessons">
+                    <i class="fas fa-book-open"></i>
+                    Darsliklar
+                </a>
+                <a href="#" class="nav-link" data-section="practice">
+                    <i class="fas fa-paint-brush"></i>
+                    Amaliyot
+                </a>
+                <a href="#" class="nav-link" data-section="shortcuts">
+                    <i class="fas fa-keyboard"></i>
+                    Tugmalar birikmalari
+                </a>
+                <a href="#" class="nav-link" data-section="quiz">
+                    <i class="fas fa-question-circle"></i>
+                    Viktorina
+                </a>
+                <a href="#" class="nav-link" data-section="daily">
+                    <i class="fas fa-calendar-day"></i>
+                    Kunlik vazifa
+                </a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <div class="hero-content">
+                        <h1>Figma o'rganishga xush kelibsiz!</h1>
+                        <p>Professional dizayner bo'lish uchun Figma dasturini mukammal o'rganing. 30+ dars, 50+ amaliy vazifa va ko'plab boshqa imkoniyatlar sizni kutmoqda.</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" data-section="lessons">
+                                <i class="fas fa-play"></i>
+                                O'rganishni boshlash
+                            </button>
+                            <button class="btn btn-secondary" data-section="practice">
+                                <i class="fas fa-code"></i>
+                                Amaliyot qilish
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="hero-graphic">
+                            <i class="fab fa-figma"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="features">
+                    <div class="feature-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>30+ Professional darslar</h3>
+                        <p>Boshlang'ich dan ilg'or darajagacha</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-tasks"></i>
+                        <h3>50+ Amaliy vazifalar</h3>
+                        <p>Real loyihalar ustida ishlash</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Viktorina va testlar</h3>
+                        <p>Bilimingizni sinab ko'ring</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-calendar"></i>
+                        <h3>Kunlik vazifalar</h3>
+                        <p>Har kuni yangi qiziqarli vazifalar</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lessons Section -->
+        <section id="lessons" class="section">
+            <div class="container">
+                <h2>Figma darsliklari</h2>
+                <p class="section-subtitle">Professional dizayner bo'lish uchun zarur bo'lgan barcha bilimlar</p>
+                
+                <div class="lessons-grid" id="lessons-grid">
+                    <!-- Lessons will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section id="practice" class="section">
+            <div class="container">
+                <h2>Amaliy vazifalar</h2>
+                <p class="section-subtitle">O'rgangan bilimlaringizni amalda sinab ko'ring</p>
+                
+                <div class="practice-grid" id="practice-grid">
+                    <!-- Practice exercises will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Shortcuts Section -->
+        <section id="shortcuts" class="section">
+            <div class="container">
+                <h2>Figma tugmalar birikmalari</h2>
+                <p class="section-subtitle">Ishlash tezligini oshirish uchun muhim tugmalar birikmalari</p>
+                
+                <div class="shortcuts-header">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="shortcuts-search" placeholder="Tugmalar birikmasini qidiring...">
+                    </div>
+                    <div class="platform-toggle">
+                        <button class="platform-btn active" data-platform="windows">
+                            <i class="fab fa-windows"></i>
+                            Windows
+                        </button>
+                        <button class="platform-btn" data-platform="mac">
+                            <i class="fab fa-apple"></i>
+                            Mac
+                        </button>
+                    </div>
+                </div>
+
+                <div class="shortcuts-table-container">
+                    <table class="shortcuts-table" id="shortcuts-table">
+                        <thead>
+                            <tr>
+                                <th>Funksiya</th>
+                                <th>Windows</th>
+                                <th>Mac</th>
+                            </tr>
+                        </thead>
+                        <tbody id="shortcuts-tbody">
+                            <!-- Shortcuts will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="section">
+            <div class="container">
+                <div class="quiz-container">
+                    <div class="quiz-header">
+                        <h2>Figma viktorinasi</h2>
+                        <p class="section-subtitle">Bilimlaringizni sinab ko'ring va natijangizni bilib oling</p>
+                    </div>
+
+                    <div class="quiz-content" id="quiz-content">
+                        <div class="quiz-info">
+                            <div class="quiz-stats">
+                                <div class="stat">
+                                    <span class="stat-number" id="current-question">1</span>
+                                    <span class="stat-label">/ <span id="total-questions">50</span></span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="progress-fill"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="question-container" id="question-container">
+                                <!-- Questions will be populated by JavaScript -->
+                            </div>
+
+                            <div class="quiz-actions">
+                                <button class="btn btn-secondary" id="prev-question" disabled>
+                                    <i class="fas fa-arrow-left"></i>
+                                    Oldingi
+                                </button>
+                                <button class="btn btn-primary" id="next-question">
+                                    Keyingi
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                                <button class="btn btn-success" id="submit-quiz" style="display: none;">
+                                    <i class="fas fa-check"></i>
+                                    Yakunlash
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-results" id="quiz-results" style="display: none;">
+                        <div class="results-content">
+                            <div class="results-score">
+                                <div class="score-circle">
+                                    <span class="score-percentage" id="score-percentage">0%</span>
+                                </div>
+                                <h3>Sizning natijangiz</h3>
+                                <p id="score-message"></p>
+                            </div>
+                            <div class="results-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">To'g'ri javoblar:</span>
+                                    <span class="detail-value" id="correct-answers">0</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Noto'g'ri javoblar:</span>
+                                    <span class="detail-value" id="incorrect-answers">0</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Jami savollar:</span>
+                                    <span class="detail-value" id="total-questions-result">50</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" id="restart-quiz">
+                                <i class="fas fa-redo"></i>
+                                Qaytadan boshlash
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daily Challenge Section -->
+        <section id="daily" class="section">
+            <div class="container">
+                <h2>Bugungi kunlik vazifa</h2>
+                <p class="section-subtitle">Har kuni yangi dizayn vazifasi bilan o'zingizni sinab ko'ring</p>
+                
+                <div class="daily-challenge" id="daily-challenge">
+                    <!-- Daily challenge will be populated by JavaScript -->
+                </div>
+
+                <div class="challenge-actions">
+                    <button class="btn btn-primary" id="new-challenge">
+                        <i class="fas fa-refresh"></i>
+                        Yangi vazifa
+                    </button>
+                    <button class="btn btn-secondary" id="share-challenge">
+                        <i class="fas fa-share"></i>
+                        Ulashish
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Design13 haqida</h3>
+                    <p>Design13 - bu professional dizaynerlar jamoasi bo'lib, o'z tajribalarini yangi avlod bilan bo'lishishga bag'ishlangan. Bizning maqsadimiz - har kimga sifatli ta'lim berish.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Bog'lanish</h3>
+                    <div class="footer-links">
+                        <a href="mailto:info@design13.uz">
+                            <i class="fas fa-envelope"></i>
+                            info@design13.uz
+                        </a>
+                        <a href="tel:+998901234567">
+                            <i class="fas fa-phone"></i>
+                            +998 90 123 45 67
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Ijtimoiy tarmoqlar</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Design13. Barcha huquqlar himoyalangan. Ushbu sayt Design13 jamoasi tomonidan ishlab chiqilgan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
